@@ -27,3 +27,9 @@ screenshots/
 # Temp
 *.tmp
 *.temp
+
+# Secretos de entorno: nunca versionar.
+# .env.example sí se versiona porque solo tiene marcadores.
+.env
+.env.*
+!.env.example

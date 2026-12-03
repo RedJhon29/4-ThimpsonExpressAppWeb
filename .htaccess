@@ -1,5 +1,8 @@
 RewriteEngine On
 
+# Nunca servir archivos ocultos: .env, .git, .gitignore, .htaccess
+RewriteRule ^\. - [R=404,L]
+
 # Si es un archivo o directorio real, servirlo directamente
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
